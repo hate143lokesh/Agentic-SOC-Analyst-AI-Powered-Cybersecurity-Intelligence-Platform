@@ -1,0 +1,23 @@
+
+[
+  {
+    "question": "What is a brute-force attack?",
+    "ground_truth": "A brute-force attack involves repeatedly attempting passwords or credentials to gain unauthorized access to an account."
+  },
+  {
+    "question": "How should a SOC analyst investigate repeated failed login attempts?",
+    "ground_truth": "The analyst should examine failed login events, identify the source IP, check its reputation, review subsequent successful logins, and investigate unusual account activity."
+  },
+  {
+    "question": "Why should successful logins after multiple failed attempts be investigated?",
+    "ground_truth": "A successful login following multiple failures may indicate that an attacker guessed or obtained valid credentials. The analyst should investigate the account, source IP, and surrounding authentication activity."
+  },
+  {
+    "question": "What is the purpose of checking an IP address reputation?",
+    "ground_truth": "IP reputation checks help identify whether an IP address has been reported for suspicious or malicious activity. Reputation data is an investigative signal, not proof of compromise."
+  },
+  {
+    "question": "What is MITRE ATT&CK technique T1110?",
+    "ground_truth": "T1110 is the MITRE ATT&CK Brute Force technique. It describes adversary attempts to gain access to accounts by guessing or repeatedly trying credentials."
+  }
+]

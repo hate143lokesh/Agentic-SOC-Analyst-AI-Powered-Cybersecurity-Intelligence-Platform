@@ -1,0 +1,6 @@
+question,faithfulness,answer_relevancy,context_precision,context_recall
+What is a brute-force attack?,0.5,0.997101272546085,0.9999999999,1.0
+How should a SOC analyst investigate repeated failed login attempts?,0.2857142857142857,0.8054189810891481,0.99999999995,1.0
+Why should successful logins after multiple failed attempts be investigated?,0.2857142857142857,0.8287282232119199,0.99999999995,1.0
+What is the purpose of checking an IP address reputation?,0.0,0.8188423959092642,0.9999999999,0.5
+What is MITRE ATT&CK technique T1110?,0.5,0.9304605738821716,0.9999999999,1.0

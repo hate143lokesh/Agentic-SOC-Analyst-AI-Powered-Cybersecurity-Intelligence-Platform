@@ -1,0 +1,42 @@
+[
+    {
+        "timestamp": "2026-12-27T10:15:00",
+        "event_type": "failed_login",
+        "username": "admin",
+        "source_ip": "192.168.1.100",
+        "status": "failed",
+        "description": "Multiple failed login attempts for admin account."
+    },
+    {
+        "timestamp": "2026-12-27T10:18:00",
+        "event_type": "successful_login",
+        "username": "john",
+        "source_ip": "192.168.1.105",
+        "status": "success",
+        "description": "User john successfully logged in."
+    },
+    {
+        "timestamp": "2026-12-27T10:22:00",
+        "event_type": "port_scan",
+        "username": "unknown",
+        "source_ip": "203.0.113.25",
+        "status": "suspicious",
+        "description": "Multiple connection attempts detected across different ports."
+    },
+    {
+        "timestamp": "2026-12-27T10:30:00",
+        "event_type": "account_locked",
+        "username": "admin",
+        "source_ip": "192.168.1.100",
+        "status": "blocked",
+        "description": "Admin account temporarily locked after repeated failed logins."
+    },
+    {
+        "timestamp": "2026-12-27T10:35:00",
+        "event_type": "file_access",
+        "username": "john",
+        "source_ip": "192.168.1.105",
+        "status": "success",
+        "description": "User john accessed a sensitive configuration file."
+    }
+]
